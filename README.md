@@ -44,6 +44,42 @@ Gosto de transformar dados brutos em insights acionáveis que geram valor real.
 
 ---
 
+## 🏆 Certificações & Cursos
+
+### ☁️ Cloud & AWS
+| Certificação | Instituição | Ano |
+|---|---|---|
+| AWS Academy Graduate - AWS Academy Cloud Foundations | Amazon Web Services | 2025 |
+| Bootcamp Nexa - Machine Learning para Iniciantes na AWS | DIO | 2024 |
+| Santander 2024 - Preparatório Certificação AWS | DIO | 2024 |
+| Trilha Big Data na Azure | Udemy | 2024 |
+
+### 📊 Dados & Ciência de Dados
+| Certificação | Instituição | Ano |
+|---|---|---|
+| Análise de Dados com Python | Universidade de São Paulo | 2025 |
+| Associate - Analytics Engineering | Itaú Unibanco | 2025 |
+| Associate - Data Engineering | Itaú Unibanco | 2025 |
+| Associate - Data Science | Itaú Unibanco | 2024 |
+| Practitioner - Business Analytics | Itaú Unibanco | 2024 |
+| Practitioner - D&A Foundation | Itaú Unibanco | 2024 |
+| Data Science | Ada | 2024 |
+| Python Data Analytics | DIO | 2024 |
+| Big Data | Workover Academy | 2024 |
+| Ciência de Dados com Python | Santander Universidades | 2023 |
+
+### 🛠️ Formação Técnica
+| Certificação | Instituição | Ano |
+|---|---|---|
+| Formação Docker Fundamentals | DIO | 2024 |
+| Formação DevOps Fundamentals | DIO | 2024 |
+| Formação .NET Developer | DIO | 2024 |
+| C# - Programação Orientada a Objetos | Workover Academy | 2023 |
+| Curso de Excel | Microsoft | 2024 |
+| Desenvolvimento de Processos BPM/ECM | TOTVS | 2024 |
+
+---
+
 ## 📊 Estatísticas do GitHub
 
 <div align="center">
